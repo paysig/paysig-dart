@@ -1,0 +1,16 @@
+name: paysig_server
+description: PaySig Technologies Ltd server-side merchant signing client. Never embed API secrets in Flutter apps.
+version: 0.1.0-beta.1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  crypto: ^3.0.0
+  http: ^1.0.0
+
+homepage: https://docs.paysig.io/sdks#signed-dart
+repository: https://github.com/paysig/paysig-dart
+issue_tracker: https://github.com/paysig/paysig-dart/issues
+topics:
+  - payments
+  - api
+  - merchant
